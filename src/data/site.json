@@ -1,0 +1,33 @@
+{
+  "name": "DevHub",
+  "tagline": "连接技术与生活的社区",
+  "nav": [
+    { "label": "首页", "path": "/" },
+    { "label": "博客", "path": "/blog" },
+    { "label": "论坛", "path": "/forum" },
+    { "label": "项目", "path": "/projects" }
+  ],
+  "hero": {
+    "title": "让技术有温度，让生活有深度",
+    "subtitle": "一个融合技术探索与生活分享的开放社区。在这里，代码与咖啡共存，灵感与日常交织。",
+    "cta": "开始探索",
+    "ctaLink": "/blog"
+  },
+  "topics": [
+    { "name": "前端开发", "icon": "🎨", "count": 42 },
+    { "name": "后端架构", "icon": "⚙️", "count": 38 },
+    { "name": "AI & ML", "icon": "🤖", "count": 31 },
+    { "name": "DevOps", "icon": "🚀", "count": 25 },
+    { "name": "生活随笔", "icon": "✍️", "count": 56 },
+    { "name": "开源项目", "icon": "🌟", "count": 29 }
+  ],
+  "footer": {
+    "description": "DevHub 是一个由社区驱动的技术与生活交流平台。我们相信，最好的创意诞生于不同领域的交汇处。",
+    "links": [
+      { "label": "关于我们", "path": "/about" },
+      { "label": "社区规范", "path": "/guidelines" },
+      { "label": "帮助中心", "path": "/help" },
+      { "label": "意见反馈", "path": "/feedback" }
+    ]
+  }
+}

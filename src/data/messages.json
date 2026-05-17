@@ -1,0 +1,15 @@
+{
+  "notifications": [
+    { "id": 1, "type": "reply", "text": "前端新鱼 回复了你的评论", "detail": "「同意你的看法，我也觉得 Vue 3 的 reactivity 系统更加直观」", "from": "前端新鱼", "avatar": "🐟", "link": "/forum/topic/101", "time": "5 分钟前", "read": false },
+    { "id": 2, "type": "star", "text": "你的项目 NeuralDraw 获得了 100 Stars!", "detail": "突破 2800 stars 里程碑", "from": "GitHub", "avatar": "⭐", "link": "/projects/neural-draw", "time": "1 小时前", "read": false },
+    { "id": 3, "type": "mention", "text": "铁锈鱼 在文章中 @提到了你", "detail": "「像 @devfish 之前说的，Rust 的编译器就是最好的老师」", "from": "铁锈鱼", "avatar": "🦀", "link": "/blog/rust-for-frontend-developers", "time": "3 小时前", "read": false },
+    { "id": 4, "type": "system", "text": "你的文章被推荐到首页", "detail": "《独立开发第一年》入选本周精选", "from": "DevHub", "avatar": "📢", "link": "/blog/indie-maker-year-one", "time": "1 天前", "read": true },
+    { "id": 5, "type": "reply", "text": "登山鱼 回复了你的帖子", "detail": "「每周末雷打不动去爬山，同好！」", "from": "登山鱼", "avatar": "⛰️", "link": "/forum/topic/301", "time": "1 天前", "read": true }
+  ],
+  "messages": [
+    { "id": 1, "from": "设计鱼", "avatar": "🎨", "preview": "你的 Markdown 编辑器太棒了！想请教下 Mermaid 渲染的实现思路", "time": "30 分钟前", "unread": true },
+    { "id": 2, "from": "禅意鱼", "avatar": "🧘", "preview": "看了你那篇《程序员的心理调适》，感触很深。有空喝杯咖啡聊聊？", "time": "2 小时前", "unread": true },
+    { "id": 3, "from": "铁锈鱼", "avatar": "🦀", "preview": "TinyKV 有个 PR 需要你 review，涉及到快照压缩的逻辑", "time": "昨天", "unread": false },
+    { "id": 4, "from": "远程鱼", "avatar": "🏡", "preview": "下周在大理有个远程工作者线下聚会，要不要来参加？", "time": "前天", "unread": false }
+  ]
+}

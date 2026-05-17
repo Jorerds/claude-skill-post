@@ -1,0 +1,422 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "技术讨论",
+      "icon": "💻",
+      "description": "前端、后端、架构、算法等技术话题的深度讨论",
+      "topics": [
+        {
+          "id": 101,
+          "title": "2026 年了，Vue 和 React 怎么选？",
+          "author": "前端新鱼",
+          "avatar": "🐟",
+          "replies": 67,
+          "views": 2340,
+          "lastActive": "2 小时前",
+          "pinned": true,
+          "tags": ["前端", "框架"],
+          "content": "作为一名即将开始新项目的全栈开发者，我在 Vue 3 和 React 19 之间犹豫不决。Vue 的模板语法更直观，Reactivity 系统开箱即用；React 的生态更丰富，Hooks 思维现在遍地开花。大家在新项目中用什么？有没有两个都深入用过的人来分享感受？",
+          "replies_data": [
+            {
+              "id": 1,
+              "author": "老鱼",
+              "avatar": "🐠",
+              "text": "个人经验：小团队、快速迭代用 Vue；大团队、需要精细控制用 React。这不是能力问题，是生态匹配度的问题。",
+              "time": "1 小时前"
+            },
+            {
+              "id": 2,
+              "author": "全栈鱼",
+              "avatar": "🦈",
+              "text": "Vue 3 + Composition API 的组合已经非常成熟了。搭配 Nuxt 3 做 SSR，开发体验一流。React 的 Server Components 方向也有道理，但目前稳定性和学习曲线还需要考量。",
+              "time": "45 分钟前"
+            },
+            {
+              "id": 3,
+              "author": "前端新鱼",
+              "avatar": "🐟",
+              "text": "感谢分享！我倾向于 Vue，因为团队里有一半同事对 React 不太熟悉。",
+              "time": "10 分钟前"
+            }
+          ]
+        },
+        {
+          "id": 102,
+          "title": "后端迁移到 Rust 的真实体验",
+          "author": "铁锈鱼",
+          "avatar": "🦀",
+          "replies": 42,
+          "views": 1890,
+          "lastActive": "5 小时前",
+          "pinned": false,
+          "tags": ["后端", "Rust"],
+          "content": "我们团队去年将一部分 Node.js 服务用 Rust 重写了。编译速度比 Node 慢但运行时性能提升了 4-6 倍，内存占用降低了 70%。不过新成员上手成本确实大。分享一些经验教训供参考。",
+          "replies_data": [
+            {
+              "id": 1,
+              "author": "Go鱼",
+              "avatar": "🐡",
+              "text": "对比过 Go 吗？我们团队选 Go 就是因为它比 Rust 容易上手，性能也够用。",
+              "time": "3 小时前"
+            },
+            {
+              "id": 2,
+              "author": "铁锈鱼",
+              "avatar": "🦀",
+              "text": "Go 确实是更务实的选择。我们选 Rust 有特定原因：需要 fine-grained 内存控制来降低云成本。",
+              "time": "2 小时前"
+            }
+          ]
+        },
+        {
+          "id": 103,
+          "title": "GraphQL 真的比 REST 好吗？实际项目中踩过的坑",
+          "author": "API鱼",
+          "avatar": "🎣",
+          "replies": 55,
+          "views": 2100,
+          "lastActive": "8 小时前",
+          "pinned": false,
+          "tags": ["架构", "API"],
+          "content": "在项目中使用 GraphQL 两年后，我想说不全是优点。N+1 查询、复杂权限控制、以及客户端缓存都是需要额外精力去处理的问题。没有银弹，分享几个我们遇到的坑和解决方案。",
+          "replies_data": [
+            {
+              "id": 1,
+              "author": "REST派",
+              "avatar": "🦎",
+              "text": "终于有人说了实话。REST + 好的文档 + OpenAPI 规范在很多场景下更简单可靠。",
+              "time": "6 小时前"
+            },
+            {
+              "id": 2,
+              "author": "GraphQL粉",
+              "avatar": "⚡",
+              "text": "用 DataLoader 解决 N+1，用 persisted queries 提升安全性。说到底还是看团队技术成熟度。",
+              "time": "4 小时前"
+            }
+          ]
+        },
+        {
+          "id": 104,
+          "title": "GraphQL 真的比 REST 好吗？实际项目中踩过的坑",
+          "author": "API鱼",
+          "avatar": "🎣",
+          "replies": 55,
+          "views": 2100,
+          "lastActive": "8 小时前",
+          "pinned": false,
+          "tags": ["架构", "API"],
+          "content": "在项目中使用 GraphQL 两年后，我想说不全是优点。N+1 查询、复杂权限控制、以及客户端缓存都是需要额外精力去处理的问题。没有银弹，分享几个我们遇到的坑和解决方案。",
+          "replies_data": [
+            {
+              "id": 1,
+              "author": "REST派",
+              "avatar": "🦎",
+              "text": "终于有人说了实话。REST + 好的文档 + OpenAPI 规范在很多场景下更简单可靠。",
+              "time": "6 小时前"
+            },
+            {
+              "id": 2,
+              "author": "GraphQL粉",
+              "avatar": "⚡",
+              "text": "用 DataLoader 解决 N+1，用 persisted queries 提升安全性。说到底还是看团队技术成熟度。",
+              "time": "4 小时前"
+            }
+          ]
+        },
+        {
+          "id": 105,
+          "title": "GraphQL 真的比 REST 好吗？实际项目中踩过的坑",
+          "author": "API鱼",
+          "avatar": "🎣",
+          "replies": 55,
+          "views": 2100,
+          "lastActive": "8 小时前",
+          "pinned": false,
+          "tags": ["架构", "API"],
+          "content": "在项目中使用 GraphQL 两年后，我想说不全是优点。N+1 查询、复杂权限控制、以及客户端缓存都是需要额外精力去处理的问题。没有银弹，分享几个我们遇到的坑和解决方案。",
+          "replies_data": [
+            {
+              "id": 1,
+              "author": "REST派",
+              "avatar": "🦎",
+              "text": "终于有人说了实话。REST + 好的文档 + OpenAPI 规范在很多场景下更简单可靠。",
+              "time": "6 小时前"
+            },
+            {
+              "id": 2,
+              "author": "GraphQL粉",
+              "avatar": "⚡",
+              "text": "用 DataLoader 解决 N+1，用 persisted queries 提升安全性。说到底还是看团队技术成熟度。",
+              "time": "4 小时前"
+            }
+          ]
+        },
+        {
+          "id": 106,
+          "title": "GraphQL 真的比 REST 好吗？实际项目中踩过的坑",
+          "author": "API鱼",
+          "avatar": "🎣",
+          "replies": 55,
+          "views": 2100,
+          "lastActive": "8 小时前",
+          "pinned": false,
+          "tags": ["架构", "API"],
+          "content": "在项目中使用 GraphQL 两年后，我想说不全是优点。N+1 查询、复杂权限控制、以及客户端缓存都是需要额外精力去处理的问题。没有银弹，分享几个我们遇到的坑和解决方案。",
+          "replies_data": [
+            {
+              "id": 1,
+              "author": "REST派",
+              "avatar": "🦎",
+              "text": "终于有人说了实话。REST + 好的文档 + OpenAPI 规范在很多场景下更简单可靠。",
+              "time": "6 小时前"
+            },
+            {
+              "id": 2,
+              "author": "GraphQL粉",
+              "avatar": "⚡",
+              "text": "用 DataLoader 解决 N+1，用 persisted queries 提升安全性。说到底还是看团队技术成熟度。",
+              "time": "4 小时前"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "项目分享",
+      "icon": "🚀",
+      "description": "展示你的开源项目、Side Project 和作品集",
+      "topics": [
+        {
+          "id": 201,
+          "title": "[开源] 我用 Rust 写了一个 Markdown 转 PDF 的工具",
+          "author": "工具鱼",
+          "avatar": "🔧",
+          "replies": 34,
+          "views": 1560,
+          "lastActive": "3 小时前",
+          "pinned": false,
+          "tags": ["开源", "Rust", "工具"],
+          "content": "周末写了一个 markdown-to-pdf 的 CLI 工具，支持代码高亮、中文字体渲染和自定义模板。欢迎大家试用和提 PR！GitHub 链接在评论区。",
+          "replies_data": [
+            {
+              "id": 1,
+              "author": "文档鱼",
+              "avatar": "📄",
+              "text": "正好需要！一直在找一个支持中文的 markdown pdf 转换器。",
+              "time": "2 小时前"
+            },
+            {
+              "id": 2,
+              "author": "贡献鱼",
+              "avatar": "💪",
+              "text": "看了代码，结构很清晰。我准备贡献一个暗色主题模板。",
+              "time": "1 小时前"
+            }
+          ]
+        },
+        {
+          "id": 202,
+          "title": "我的 Homelab 进化史：从树莓派到机架",
+          "author": "server_fish",
+          "avatar": "🖥️",
+          "replies": 28,
+          "views": 1340,
+          "lastActive": "1 天前",
+          "pinned": false,
+          "tags": ["Homelab", "DevOps", "分享"],
+          "content": "五年的 Homelab 进化历程，从一块树莓派 3B 开始，到现在的小型机柜。每一步的决策过程和踩过的坑都在这里了。",
+          "replies_data": [
+            {
+              "id": 1,
+              "author": "羡慕鱼",
+              "avatar": "😲",
+              "text": "这机柜太帅了！我也是从树莓派开始的，现在还在用。",
+              "time": "20 小时前"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "生活角落",
+      "icon": "☕",
+      "description": "聊生活、聊成长、聊那些代码之外的美好事物",
+      "topics": [
+        {
+          "id": 301,
+          "title": "程序员周末都在做什么？",
+          "author": "周末鱼",
+          "avatar": "🌴",
+          "replies": 128,
+          "views": 4200,
+          "lastActive": "1 小时前",
+          "pinned": false,
+          "tags": ["生活", "闲聊"],
+          "content": "好奇各位同行周末会做什么？是继续写代码、看技术书，还是完全脱离屏幕去户外？我最近在尝试周末数字排毒，感觉周一状态好了不少。",
+          "replies_data": [
+            {
+              "id": 1,
+              "author": "登山鱼",
+              "avatar": "⛰️",
+              "text": "每周六雷打不动去爬山。远离屏幕 8 小时之后，写出的代码质量明显更高。",
+              "time": "30 分钟前"
+            },
+            {
+              "id": 2,
+              "author": "厨神鱼",
+              "avatar": "👨‍🍳",
+              "text": "周末 = 研究新菜谱。做饭和写代码一样让人治愈，而且成果可以吃。",
+              "time": "25 分钟前"
+            },
+            {
+              "id": 3,
+              "author": "卷王鱼",
+              "avatar": "📚",
+              "text": "周末是唯一不被打断的学习时间。上周看完了《Designing Data-Intensive Applications》。",
+              "time": "15 分钟前"
+            },
+            {
+              "id": 4,
+              "author": "摸鱼鱼",
+              "avatar": "🎮",
+              "text": "打游戏、看电影、撸猫。生活不应该全是代码。",
+              "time": "5 分钟前"
+            }
+          ]
+        },
+        {
+          "id": 302,
+          "title": "作为程序员，你用什么键盘？",
+          "author": "键帽鱼",
+          "avatar": "⌨️",
+          "replies": 95,
+          "views": 3100,
+          "lastActive": "4 小时前",
+          "pinned": false,
+          "tags": ["硬件", "外设", "生活"],
+          "content": "最近想换键盘了。用过 Cherry 红轴和 Box 白轴，在想要不要试试静电容或者 Alice 配列。分享你们的键盘和轴体搭配吧！",
+          "replies_data": [
+            {
+              "id": 1,
+              "author": "HHKB鱼",
+              "avatar": "🖱️",
+              "text": "HHKB Professional Hybrid Type-S，追求的就是那种纯粹的编程手感。",
+              "time": "3 小时前"
+            },
+            {
+              "id": 2,
+              "author": "客制化鱼",
+              "avatar": "✨",
+              "text": "自组了一把 Corne 分体键盘，适应了两周但之后回不去了。",
+              "time": "2 小时前"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "求职与成长",
+      "icon": "📈",
+      "description": "面试经验、职业规划、技能提升和行业洞察",
+      "topics": [
+        {
+          "id": 401,
+          "title": "今年跳槽市场行情怎么样？",
+          "author": "找工鱼",
+          "avatar": "📋",
+          "replies": 73,
+          "views": 2800,
+          "lastActive": "2 小时前",
+          "pinned": false,
+          "tags": ["求职", "行业"],
+          "content": "4 年经验全栈，最近在刷题准备跳槽。感觉 AI 相关的岗位在增加，传统 CRUD 岗位在减少。有同样在准备的人吗？分享一下大家看到的市场动向。",
+          "replies_data": [
+            {
+              "id": 1,
+              "author": "面试官鱼",
+              "avatar": "👔",
+              "text": "作为面试官，现在更看重解决实际问题的能力，而非单纯算法题。建议准备一些有深度的项目经历。",
+              "time": "1 小时前"
+            },
+            {
+              "id": 2,
+              "author": "转行鱼",
+              "avatar": "🔄",
+              "text": "我是从传统行业转过来的，感觉门槛确实在变高，但真正有工程能力的人永远稀缺。",
+              "time": "40 分钟前"
+            }
+          ]
+        },
+        {
+          "id": 402,
+          "title": "技术 Lead 的日常到底在做什么？",
+          "author": "成长鱼",
+          "avatar": "🌱",
+          "replies": 41,
+          "views": 1650,
+          "lastActive": "6 小时前",
+          "pinned": false,
+          "tags": ["职业发展", "管理"],
+          "content": "做了 5 年 IC，最近在考虑要不要转管理线。想知道技术 Lead 或者 Engineering Manager 的日常是什么样的？写代码的时间大概占多少？",
+          "replies_data": [
+            {
+              "id": 1,
+              "author": "Lead鱼",
+              "avatar": "🦅",
+              "text": "我目前写代码的时间大概 30%。其他时间在：1对1沟通、架构评审、需求梳理、辅导 junior、开会。转型最大的挑战是放下「我亲自上阵更快」的执念。",
+              "time": "5 小时前"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "水潭",
+      "icon": "💦",
+      "description": "灌水区，自由讨论、新闻八卦和轻松话题",
+      "topics": [
+        {
+          "id": 501,
+          "title": "晒晒你今天的工作环境",
+          "author": "环境鱼",
+          "avatar": "🪴",
+          "replies": 156,
+          "views": 5200,
+          "lastActive": "30 分钟前",
+          "pinned": true,
+          "tags": ["晒图", "水潭"],
+          "content": "RT，纯粹的晒桌面帖。不管是公司工位、家里书房还是小区咖啡馆，晒出你今天在哪儿写代码！",
+          "replies_data": [
+            {
+              "id": 1,
+              "author": "极简鱼",
+              "avatar": "🤍",
+              "text": "MacBook + 外接显示器 + 机械键盘 + 一杯咖啡。极简但够用。",
+              "time": "20 分钟前"
+            },
+            {
+              "id": 2,
+              "author": "窗边鱼",
+              "avatar": "🪟",
+              "text": "今天天气好，搬到阳台上写代码。打字速度和体温成正比。",
+              "time": "15 分钟前"
+            },
+            {
+              "id": 3,
+              "author": "夜猫鱼",
+              "avatar": "🦉",
+              "text": "凌晨 2 点的桌面——三瓶 Red Bull 和一堆 TypeScript 错误。",
+              "time": "10 分钟前"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

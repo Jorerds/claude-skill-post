@@ -1,0 +1,333 @@
+/* ========================================
+   DevHub — Neo-Brutalism Design System
+   ======================================== */
+
+:root {
+  /* Color palette */
+  --c-yellow: #FFD700;
+  --c-yellow-dark: #E6C200;
+  --c-pink: #FF6B6B;
+  --c-pink-dark: #E55A5A;
+  --c-cyan: #4ECDC4;
+  --c-cyan-dark: #3DB8B0;
+  --c-lime: #A8E6CF;
+  --c-orange: #FF8C42;
+  --c-black: #1A1A1A;
+  --c-white: #FFFEF9;
+  --c-gray: #F0EDE4;
+  --c-gray-dark: #D4CFC4;
+
+  /* Semantic tokens */
+  --bg: var(--c-white);
+  --bg-alt: var(--c-gray);
+  --text: var(--c-black);
+  --text-muted: #555;
+  --accent: var(--c-pink);
+  --accent-alt: var(--c-cyan);
+  --accent-tert: var(--c-yellow);
+  --border-color: var(--c-black);
+
+  /* Brutalist specifics */
+  --border-width: 3px;
+  --shadow-offset: 4px;
+  --shadow: var(--shadow-offset) var(--shadow-offset) 0px var(--c-black);
+  --shadow-sm: 3px 3px 0px var(--c-black);
+  --radius: 0px; /* sharp by default for brutalism */
+
+  /* Typography */
+  --font-display: 'Fredoka', system-ui, sans-serif;
+  --font-body: 'Work Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--bg);
+  background-image:
+    radial-gradient(circle at 20% 50%, rgba(78, 205, 196, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(255, 107, 107, 0.04) 0%, transparent 50%);
+}
+
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+ul, ol { list-style: none; }
+button { cursor: pointer; font: inherit; border: none; background: none; }
+input, textarea { font: inherit; }
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--c-black);
+}
+
+h1 { font-size: clamp(2.5rem, 5vw, 4rem); }
+h2 { font-size: clamp(1.75rem, 3.5vw, 2.5rem); }
+h3 { font-size: clamp(1.25rem, 2.5vw, 1.75rem); }
+
+/* ========================================
+   Brutalist Utility Classes
+   ======================================== */
+
+.brutal-border {
+  border: var(--border-width) solid var(--border-color);
+}
+
+.brutal-shadow {
+  box-shadow: var(--shadow);
+}
+
+.brutal-shadow-sm {
+  box-shadow: var(--shadow-sm);
+}
+
+.brutal-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--c-black);
+  background: var(--c-yellow);
+  border: var(--border-width) solid var(--c-black);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.1s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+}
+
+.brutal-btn:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px var(--c-black);
+}
+
+.brutal-btn:active {
+  transform: translate(4px, 4px);
+  box-shadow: none;
+}
+
+.brutal-btn--pink {
+  background: var(--c-pink);
+  color: #fff;
+}
+
+.brutal-btn--cyan {
+  background: var(--c-cyan);
+}
+
+.brutal-btn--black {
+  background: var(--c-black);
+  color: var(--c-white);
+}
+
+.brutal-tag {
+  display: inline-block;
+  padding: 0.2rem 0.7rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.75rem;
+  border: 2px solid var(--c-black);
+  background: var(--c-gray);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.brutal-tag--yellow { background: var(--c-yellow); }
+.brutal-tag--pink { background: var(--c-pink); color: #fff; }
+.brutal-tag--cyan { background: var(--c-cyan); }
+
+.brutal-card {
+  background: var(--c-white);
+  border: var(--border-width) solid var(--c-black);
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+  transition: all 0.15s ease;
+}
+
+.brutal-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px var(--c-black);
+}
+
+.brutal-card--pink:hover { box-shadow: 6px 6px 0px var(--c-pink); }
+.brutal-card--cyan:hover { box-shadow: 6px 6px 0px var(--c-cyan); }
+.brutal-card--yellow:hover { box-shadow: 6px 6px 0px var(--c-yellow); }
+
+.brutal-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  border: var(--border-width) solid var(--c-black);
+  background: var(--c-white);
+  outline: none;
+  transition: box-shadow 0.1s;
+}
+
+.brutal-input:focus {
+  box-shadow: var(--shadow-sm);
+}
+
+/* ========================================
+   Layout
+   ======================================== */
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.main-content {
+  flex: 1;
+  padding: 2rem 0 4rem;
+}
+
+.page-header {
+  padding: 3rem 0 2rem;
+  border-bottom: var(--border-width) solid var(--c-black);
+  margin-bottom: 2rem;
+}
+
+.page-header h1 {
+  margin-bottom: 0.5rem;
+}
+
+.page-header p {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+}
+
+/* ========================================
+   Scrollbar
+   ======================================== */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--c-gray);
+  border-left: 2px solid var(--c-black);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--c-yellow);
+  border: 2px solid var(--c-black);
+}
+
+/* ========================================
+   Transition utilities
+   ======================================== */
+
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.25s ease;
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+.slide-up-enter-active {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.slide-up-leave-active {
+  transition: all 0.2s ease-in;
+}
+.slide-up-enter-from {
+  opacity: 0;
+  transform: translateY(20px);
+}
+.slide-up-leave-to {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+/* ========================================
+   Responsive helpers
+   ======================================== */
+
+@media (max-width: 768px) {
+  :root {
+    font-size: 15px;
+  }
+
+  .container {
+    padding: 0 1rem;
+  }
+
+  .page-header {
+    padding: 2rem 0 1.5rem;
+  }
+}
+
+/* ========================================
+   Stagger animations
+   ======================================== */
+
+.stagger-enter-active {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.stagger-enter-from {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+@keyframes pop-in {
+  0% { transform: scale(0.8); opacity: 0; }
+  70% { transform: scale(1.05); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.pop-in {
+  animation: pop-in 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes slide-in-left {
+  from { transform: translateX(-30px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slide-in-right {
+  from { transform: translateX(30px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+/* ========================================
+   Focus & selection
+   ======================================== */
+
+::selection {
+  background: var(--c-yellow);
+  color: var(--c-black);
+}
+
+:focus-visible {
+  outline: 3px solid var(--c-pink);
+  outline-offset: 2px;
+}

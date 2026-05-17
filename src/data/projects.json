@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "neural-draw",
+    "name": "NeuralDraw",
+    "tagline": "手绘草图秒变精美 UI 设计稿",
+    "description": "一个基于扩散模型的 AI 设计工具，将随手画的线框图转化为高保真 UI 界面。支持多种设计风格模板，可以直接导出为 HTML/CSS 代码或者 Figma 文件。",
+    "author": "devfish",
+    "authorAvatar": "🦀",
+    "emoji": "🎨",
+    "tags": ["AI & ML", "设计工具", "开源"],
+    "stars": 2847,
+    "forks": 312,
+    "lang": "Python + React",
+    "featured": true,
+    "updates": [
+      { "date": "2026-05-01", "text": "v2.0 发布：新增 Figma 插件支持" },
+      { "date": "2026-04-15", "text": "模型推理速度提升 3 倍" },
+      { "date": "2026-03-20", "text": "对 v1.0 进行重大重构" }
+    ]
+  },
+  {
+    "slug": "rustql",
+    "name": "RustQL",
+    "tagline": "用 SQL 语法查询 JSON 和 CSV 文件",
+    "description": "一个高性能的 CLI 数据查询工具，使用 Rust 编写。支持对 JSON、CSV、Parquet 等格式的本地文件执行类 SQL 查询，无需导入数据库。内置查询优化器和并行处理。",
+    "author": "rust_fish",
+    "authorAvatar": "🦀",
+    "emoji": "⚡",
+    "tags": ["Rust", "CLI工具", "数据处理"],
+    "stars": 1280,
+    "forks": 89,
+    "lang": "Rust",
+    "featured": true,
+    "updates": [
+      { "date": "2026-04-28", "text": "支持 Parquet 格式查询" },
+      { "date": "2026-04-10", "text": "添加跨文件 JOIN 支持" }
+    ]
+  },
+  {
+    "slug": "devhub",
+    "name": "DevHub 社区",
+    "tagline": "你正在使用的交流平台",
+    "description": "一个融合技术讨论、博客分享、项目展示的综合社区平台。采用 Vue 3 + Vite 构建，设计风格为新粗野主义（Neo-Brutalism），致力于打造有温度的开发者交流空间。",
+    "author": "DevHub 团队",
+    "authorAvatar": "🐟",
+    "emoji": "🌐",
+    "tags": ["Vue 3", "社区", "开源"],
+    "stars": 0,
+    "forks": 0,
+    "lang": "Vue 3 + JavaScript",
+    "featured": false,
+    "updates": [
+      { "date": "2026-05-13", "text": "项目初始化，前端框架搭建" }
+    ]
+  },
+  {
+    "slug": "pomo-focus",
+    "name": "PomoFocus",
+    "tagline": "极简番茄钟 + 深度工作追踪",
+    "description": "一个注重隐私和用户体验的番茄钟应用。支持自定义工作时间块（非传统 25 分钟）、专注度评分、每周统计报告、以及与常用待办工具（Todoist、Notion）的集成。所有数据本地存储。",
+    "author": "mindful_fish",
+    "authorAvatar": "🧘",
+    "emoji": "🍅",
+    "tags": ["效率", "前端开发", "PWA"],
+    "stars": 756,
+    "forks": 94,
+    "lang": "Vue 3 + TypeScript",
+    "featured": false,
+    "updates": [
+      { "date": "2026-04-20", "text": "PWA 离线支持上线" },
+      { "date": "2026-03-15", "text": "深色模式适配完成" }
+    ]
+  },
+  {
+    "slug": "tiny-kv",
+    "name": "TinyKV",
+    "tagline": "200 行代码的分布式键值存储",
+    "description": "一个教学性质的分布式 KV 存储，用最少的代码展示 Raft 共识算法的核心原理。包含领导者选举、日志复制和快照压缩三个核心模块。适合作为分布式系统学习的入门材料。",
+    "author": "rust_fish",
+    "authorAvatar": "🦀",
+    "emoji": "💾",
+    "tags": ["分布式系统", "Rust", "教育"],
+    "stars": 3420,
+    "forks": 456,
+    "lang": "Rust",
+    "featured": true,
+    "updates": [
+      { "date": "2026-05-05", "text": "添加中文注释和文档" },
+      { "date": "2026-03-01", "text": "v2.1 快照压缩优化" }
+    ]
+  },
+  {
+    "slug": "markflow",
+    "name": "MarkFlow",
+    "tagline": "所见即所得的 Markdown 编辑器",
+    "description": "一个精致的 Markdown 编辑器，支持实时预览、代码高亮、数学公式、Mermaid 图表和自定义 CSS 主题。内置 Git 集成，可以直接将文档推送到 GitHub。",
+    "author": "ui_fish",
+    "authorAvatar": "🎨",
+    "emoji": "📝",
+    "tags": ["工具", "前端开发", "编辑器"],
+    "stars": 1890,
+    "forks": 203,
+    "lang": "React + TypeScript",
+    "featured": false,
+    "updates": [
+      { "date": "2026-04-30", "text": "v3.0 Mermaid 图表支持" },
+      { "date": "2026-04-01", "text": "AI 辅助写作功能上线" }
+    ]
+  }
+]

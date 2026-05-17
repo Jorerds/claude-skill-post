@@ -1,0 +1,67 @@
+{
+  "currentUser": "devfish",
+  "users": {
+    "devfish": {
+      "username": "devfish",
+      "displayName": "DevFish",
+      "avatar": "🦀",
+      "bio": "全栈开发者 | Rust 爱好者 | 开源贡献者。白天写代码，晚上写博客。相信技术应该让世界更美好。",
+      "location": "远程 · 地球",
+      "joinDate": "2024-03-15",
+      "website": "https://devfish.dev",
+      "github": "https://github.com/devfish",
+      "skills": ["Rust", "Vue 3", "Python", "DevOps", "系统编程"],
+      "stats": {
+        "posts": 42,
+        "projects": 6,
+        "replies": 315,
+        "stars": 8520
+      },
+      "activity": [
+        { "type": "post", "text": "发布了文章《Vue 3 Composition API 深度解析》", "date": "2026-05-10", "link": "/blog/vue3-composition-api-deep-dive" },
+        { "type": "project", "text": "NeuralDraw 项目 v2.0 发布", "date": "2026-05-01", "link": "/projects/neural-draw" },
+        { "type": "reply", "text": "在《2026 年了，Vue 和 React 怎么选？》中回复", "date": "2026-04-28", "link": "/forum/topic/101" },
+        { "type": "star", "text": "获得 500+ GitHub Stars", "date": "2026-04-20" },
+        { "type": "post", "text": "发布了文章《AI Agent 实战》", "date": "2026-04-25", "link": "/blog/ai-agents-practical-guide" },
+        { "type": "reply", "text": "在《GraphQL 真的比 REST 好吗？》中回复", "date": "2026-04-22", "link": "/forum/topic/103" },
+        { "type": "project", "text": "TinyKV 项目添加中文文档", "date": "2026-05-05", "link": "/projects/tiny-kv" }
+      ]
+    },
+    "fish_wfh": {
+      "username": "fish_wfh",
+      "displayName": "远程鱼",
+      "avatar": "🏡",
+      "bio": "远程工作实践者 · 效率工具爱好者 · 数字游牧生活",
+      "location": "大理",
+      "joinDate": "2024-01-08",
+      "stats": { "posts": 18, "projects": 2, "replies": 142 }
+    },
+    "ui_fish": {
+      "username": "ui_fish",
+      "displayName": "设计鱼",
+      "avatar": "🎨",
+      "bio": "UI 工程师 · 在代码和设计之间寻找平衡点",
+      "location": "深圳",
+      "joinDate": "2024-06-20",
+      "stats": { "posts": 15, "projects": 3, "replies": 89 }
+    },
+    "rust_fish": {
+      "username": "rust_fish",
+      "displayName": "铁锈鱼",
+      "avatar": "🦀",
+      "bio": "Rust 狂热分子 · 系统编程 · 开源贡献者",
+      "location": "杭州",
+      "joinDate": "2024-05-12",
+      "stats": { "posts": 23, "projects": 5, "replies": 167 }
+    },
+    "mindful_fish": {
+      "username": "mindful_fish",
+      "displayName": "禅意鱼",
+      "avatar": "🧘",
+      "bio": "关注开发者心理健康 · 冥想实践者",
+      "location": "成都",
+      "joinDate": "2024-08-01",
+      "stats": { "posts": 12, "projects": 1, "replies": 78 }
+    }
+  }
+}

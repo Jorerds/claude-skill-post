@@ -1,0 +1,179 @@
+[
+  {
+    "slug": "vue3-composition-api-deep-dive",
+    "title": "Vue 3 Composition API 深度解析：从入门到实战",
+    "excerpt": "深入理解 Vue 3 的 Composition API 设计理念，通过实际案例掌握 ref、reactive、computed 和 watch 的使用技巧。",
+    "author": "fish",
+    "authorAvatar": "🐟",
+    "date": "2026-05-10",
+    "tags": ["前端开发", "Vue", "JavaScript"],
+    "coverEmoji": "📐",
+    "readTime": "12 min",
+    "featured": true,
+    "content": [
+      { "type": "heading", "text": "为什么需要 Composition API？" },
+      { "type": "paragraph", "text": "在 Vue 2 中，Options API 通过 data、methods、computed 等选项来组织组件逻辑。这种方式在小型组件中表现出色，但当组件变得复杂时，同一个逻辑关注点会被分散在不同的选项中，导致代码难以维护和理解。Composition API 的核心思想是：按逻辑关注点组织代码，而不是按选项类型。" },
+      { "type": "heading", "text": "ref vs reactive：如何选择？" },
+      { "type": "paragraph", "text": "ref 适用于基本类型数据（string、number、boolean），也可以用于对象，但需要通过 .value 访问。reactive 适用于对象类型，会自动深度响应式。实践中，推荐使用 ref 作为默认选择，因为它更灵活，且可以通过 setup 配合模板自动解包。" },
+      { "type": "code", "text": "const count = ref(0)\nconst state = reactive({ name: 'DevHub', count: 0 })\n\n// ref 在 script 中需要 .value\nconsole.log(count.value)\n\n// 但在模板中自动解包\n// <p>{{ count }}</p>" },
+      { "type": "heading", "text": "Composables：逻辑复用的艺术" },
+      { "type": "paragraph", "text": "Composables 是 Composition API 最强大的特性之一。它将可复用的有状态逻辑封装为函数，可以跨组件共享。一个好的 Composable 应该遵循单一职责原则，并且命名以 'use' 开头。" },
+      { "type": "code", "text": "// useCounter.js\nexport function useCounter(initialValue = 0) {\n  const count = ref(initialValue)\n  const increment = () => count.value++\n  const decrement = () => count.value--\n  return { count, increment, decrement }\n}" },
+      { "type": "heading", "text": "实战案例：构建响应式数据列表" },
+      { "type": "paragraph", "text": "让我们结合所有学到的知识，构建一个完整的响应式数据列表组件。这个案例会涵盖数据获取、状态管理、过滤和排序等功能。使用 Composition API 搭配 <script setup> 语法糖，可以让代码更加简洁直观。" },
+      { "type": "paragraph", "text": "通过这个案例我们可以看到，Composition API 不仅解决了代码组织的问题，还带来了更好的 TypeScript 支持、更灵活的代码复用方式，以及更清晰的逻辑关联。这正是 Vue 3 设计的核心目标：让开发者能够更高效地构建可维护的大规模应用。" }
+    ]
+  },
+  {
+    "slug": "rust-for-frontend-developers",
+    "title": "从零开始：前端开发者的 Rust 学习之路",
+    "excerpt": "作为一名前端开发者，为什么要学 Rust？这篇文章带你了解 Rust 的核心概念，以及它如何改变你对编程的认知。",
+    "author": "devfish",
+    "authorAvatar": "🦀",
+    "date": "2026-05-08",
+    "tags": ["后端架构", "Rust", "学习笔记"],
+    "coverEmoji": "🦀",
+    "readTime": "15 min",
+    "featured": false,
+    "content": [
+      { "type": "heading", "text": "前端开发者为什么应该关注 Rust？" },
+      { "type": "paragraph", "text": "Rust 连续多年被评为最受开发者喜爱的编程语言。对于前端开发者来说，Rust 通过 WASM 进入浏览器领域，同时 SWC、Rspack、Turbopack 等工具链正在重塑前端基础设施。学习 Rust 不仅是学习一门语言，更是理解系统级编程思维的一扇窗。" },
+      { "type": "heading", "text": "所有权系统：Rust 的灵魂" },
+      { "type": "paragraph", "text": "Rust 的所有权系统是其最独特的设计——没有垃圾回收，却保证了内存安全。每个值在任何时刻只有一个所有者，当所有者离开作用域，值就会被自动释放。这个概念初学时会感到约束，但一旦理解，你会对内存管理有全新的认识。" },
+      { "type": "heading", "text": "从 TypeScript 到 Rust：思维模式的转变" },
+      { "type": "paragraph", "text": "作为前端开发者，你可能习惯了动态类型和垃圾回收的便利。Rust 强制你在编译时处理所有可能的错误，这种约束一开始会让开发速度变慢，但它带来的回报是：运行时的崩溃几乎消失。" },
+      { "type": "heading", "text": "实战：用 Rust + WASM 加速前端计算" },
+      { "type": "paragraph", "text": "通过 wasm-pack 工具，我们可以将 Rust 代码编译为 WebAssembly，在浏览器中运行。对于图像处理、数据可视化等计算密集型任务，Rust + WASM 可以带来显著的性能提升。" }
+    ]
+  },
+  {
+    "slug": "design-thinking-for-engineers",
+    "title": "工程师的设计思维：写出会「呼吸」的界面",
+    "excerpt": "设计与工程不是对立面。从排版节奏到色彩语义，探索如何让技术实现服务于用户体验，打造有温度的产品界面。",
+    "author": "ui_fish",
+    "authorAvatar": "🎨",
+    "date": "2026-05-06",
+    "tags": ["设计", "UX", "前端开发"],
+    "coverEmoji": "🎨",
+    "readTime": "10 min",
+    "featured": true,
+    "content": [
+      { "type": "heading", "text": "设计师与工程师的共同语言" },
+      { "type": "paragraph", "text": "在团队中，设计师和前端工程师之间的沟通往往存在信息损耗。设计师关心「为什么」，而工程师关心「怎么实现」。理解设计思维，可以帮助工程师更好地将设计意图转化为代码。" },
+      { "type": "heading", "text": "排版节奏：不仅仅是字体大小" },
+      { "type": "paragraph", "text": "好的排版是有呼吸感的。这不仅仅关乎字体选择，还包括行高、字间距、段落间距、以及不同层级之间的比例关系。一个实用的技巧是使用「垂直节律」——所有间距都基于基准网格的倍数。" },
+      { "type": "heading", "text": "色彩语义：从直觉到系统" },
+      { "type": "paragraph", "text": "色彩的选择从来不是纯粹的审美决定。每种颜色都带有文化和心理的语义。在构建设计系统时，将色彩分为「功能性色值」（用于状态传达）和「情感性色值」（用于品牌表达）是一个有效的策略。" },
+      { "type": "heading", "text": "动效设计：界面中的「看不见的力量」" },
+      { "type": "paragraph", "text": "动画不是装饰，而是用户理解界面变化的关键线索。适当的过渡动画可以帮助用户建立空间心智模型，使界面从「静态」变为「会呼吸的」。关键在于：快速（150-300ms）、自然（缓动函数）、有目的性。" }
+    ]
+  },
+  {
+    "slug": "remote-work-productivity",
+    "title": "远程工作 3 年后，我总结的 8 个效率法则",
+    "excerpt": "从时间管理到信息饮食，从办公环境到心理调适——一个远程工作者的真实经验分享。",
+    "author": "fish_wfh",
+    "authorAvatar": "🏡",
+    "date": "2026-05-04",
+    "tags": ["生活随笔", "效率", "远程工作"],
+    "coverEmoji": "🏡",
+    "readTime": "8 min",
+    "featured": false,
+    "content": [
+      { "type": "heading", "text": "法则一：时间块胜过番茄钟" },
+      { "type": "paragraph", "text": "番茄钟（25分钟工作+5分钟休息）对于需要频繁切换上下文的工程师来说过于细碎。我推荐使用「时间块」：将一天分为 2-3 个大块，每个块 2-3 小时，专注于一个主题。" },
+      { "type": "heading", "text": "法则二：异步优先沟通" },
+      { "type": "paragraph", "text": "远程团队的效率核心在于异步沟通。除非是紧急问题，否则优先使用文档、录制视频而不是实时会议。这不仅减少中断，还能沉淀团队知识。" },
+      { "type": "heading", "text": "法则三：建立「下班仪式」" },
+      { "type": "paragraph", "text": "当办公室与家合二为一时，工作与生活的边界变得模糊。建立下班仪式——比如散步15分钟、关闭工作消息通知、整理明天的任务清单——可以帮助大脑切换状态。" },
+      { "type": "heading", "text": "法则四到八：更多实践心得" },
+      { "type": "paragraph", "text": "信息饮食管理（减少被动消费）、建立深度工作空间（物理和心理）、保持社交连接（定期线下见面）、投资人体工学设备、拥抱异步学习——这些法则共同构成了我远程工作的操作系统。" }
+    ]
+  },
+  {
+    "slug": "building-a-home-lab",
+    "title": "家用服务器搭建指南：从硬件选型到服务部署",
+    "excerpt": "用一台旧电脑搭建你的个人数据中心。详解硬件选择、Proxmox 虚拟机配置和常用自部署服务推荐。",
+    "author": "server_fish",
+    "authorAvatar": "🖥️",
+    "date": "2026-05-02",
+    "tags": ["DevOps", "Homelab", "后端架构"],
+    "coverEmoji": "🖥️",
+    "readTime": "14 min",
+    "featured": false,
+    "content": [
+      { "type": "heading", "text": "为什么你需要一个 Homelab？" },
+      { "type": "paragraph", "text": "家用服务器（Homelab）不仅是技术爱好者的玩具，更是实践 DevOps 技能的最佳沙盒。在 Homelab 中，你可以自由实验容器化、CI/CD、监控系统、网络安全等企业级技术，而不用担心账单爆炸或生产事故。" },
+      { "type": "heading", "text": "硬件选择：从捡垃圾开始" },
+      { "type": "paragraph", "text": "一台二手 ThinkCentre 或 OptiPlex 迷你机就可以成为出色的家用服务器。核心考虑：CPU 核心数（至少 4 核）、内存容量（至少 16GB，建议 32GB+）、存储（SSD 系统盘 + HDD 数据盘）。功耗也是重要因素——毕竟它要 7x24 运行。" },
+      { "type": "heading", "text": "Proxmox VE：虚拟化的好帮手" },
+      { "type": "paragraph", "text": "Proxmox VE 是一个开源的虚拟化平台，支持 KVM 虚拟机和 LXC 容器。它提供 Web 管理界面，比 ESXi 更开放，比纯 Docker 更灵活。你可以在上面同时运行 Ubuntu VM、Docker LXC 和各种网络实验。" },
+      { "type": "heading", "text": "推荐的自部署服务" },
+      { "type": "paragraph", "text": "Nginx Proxy Manager（反向代理）、Pi-hole（广告过滤）、Home Assistant（智能家居控制中心）、Nextcloud（私有云盘）、Jellyfin（媒体服务器）——这些服务构成了一个家庭数字基础设施。" }
+    ]
+  },
+  {
+    "slug": "mental-health-for-devs",
+    "title": "程序员的心理调适：在高速迭代中保持内心平静",
+    "excerpt": "技术更新永无止境，但不应该以心理健康为代价。探讨程序员常见的心理误区与自我关怀的实践方法。",
+    "author": "mindful_fish",
+    "authorAvatar": "🧘",
+    "date": "2026-04-28",
+    "tags": ["生活随笔", "心理", "成长"],
+    "coverEmoji": "🧘",
+    "readTime": "9 min",
+    "featured": true,
+    "content": [
+      { "type": "heading", "text": "冒名顶替综合症：你不是一个人" },
+      { "type": "paragraph", "text": "调查显示，超过 58% 的技术从业者曾经历过冒名顶替综合症。看着社交媒体上他人的成就，感觉自己永远学不完新技术，怀疑自己是不是「不够格」。但现实是：没有人能掌握所有技术，专注比广度更重要。" },
+      { "type": "heading", "text": "信息焦虑的源头" },
+      { "type": "paragraph", "text": "技术博客、Twitter、Hacker News、周报、播客——信息的洪流永远不会停歇。关键不是消费更多信息，而是建立质量的筛选标准和消费的节奏感。每周设定「信息消费时间预算」是一个可行的方法。" },
+      { "type": "heading", "text": "代码之外的自我价值" },
+      { "type": "paragraph", "text": "当你的身份过度绑定在「程序员」这个标签上时，任何技术上的挫折都会动摇自我价值感。培养代码之外的兴趣和身份——无论是烹饪、运动还是音乐——都是心理健康的重要保障。" }
+    ]
+  },
+  {
+    "slug": "ai-agents-practical-guide",
+    "title": "AI Agent 实战：从 LangChain 到自定义智能体架构",
+    "excerpt": "深入理解 AI Agent 的工作原理，用一个实际的代码助手项目演示如何构建可靠的智能体系统。",
+    "author": "devfish",
+    "authorAvatar": "🦀",
+    "date": "2026-04-25",
+    "tags": ["AI & ML", "Python", "后端架构"],
+    "coverEmoji": "🤖",
+    "readTime": "18 min",
+    "featured": false,
+    "content": [
+      { "type": "heading", "text": "AI Agent 的核心概念" },
+      { "type": "paragraph", "text": "AI Agent（智能体）是一种能够自主感知环境、做出决策并执行行动的系统。在大模型时代，Agent 通常以 LLM 为「大脑」，通过工具调用（Tool Calling）来与外部世界交互。核心组件包括：规划、记忆、工具使用和反思。" },
+      { "type": "heading", "text": "LangChain vs 自定义实现" },
+      { "type": "paragraph", "text": "LangChain 提供了丰富的抽象，但在生产环境中，它的复杂性有时会带来维护负担。如果你的需求明确，直接使用 LLM SDK + 自定义编排可能更加简洁。关键是根据团队规模和项目复杂度做出选择。" },
+      { "type": "heading", "text": "构建一个代码审查 Agent" },
+      { "type": "paragraph", "text": "通过一个完整的示例，我们展示如何构建一个能读取代码、运行检查、提出修改建议的代码审查 Agent。这涉及文件系统工具、Shell 执行工具和 Git 操作工具的集成。" },
+      { "type": "heading", "text": "可靠性与安全边界" },
+      { "type": "paragraph", "text": "让 AI 执行真实操作时，安全边界至关重要。权限控制（沙盒化）、操作确认（人类审批关键步骤）、日志审计（完整记录所有操作）——这些是生产级 Agent 的必备机制。" }
+    ]
+  },
+  {
+    "slug": "indie-maker-year-one",
+    "title": "独立开发第一年：从 0 到 3000 用户的真实复盘",
+    "excerpt": "用一年时间打造一个产品并实现盈利。这不是一夜暴富的故事，而是关于定价、营销和用户增长的实战经验。",
+    "author": "fish_indie",
+    "authorAvatar": "🚢",
+    "date": "2026-04-20",
+    "tags": ["生活随笔", "独立开发", "创业"],
+    "coverEmoji": "🚢",
+    "readTime": "11 min",
+    "featured": true,
+    "content": [
+      { "type": "heading", "text": "从 Side Project 到独立产品" },
+      { "type": "paragraph", "text": "每个独立开发者的旅程都从一个 Side Project 开始。但要让 Side Project 变成能够支撑生活的产品，需要经历三个关键的转变：从「为兴趣」到「为用户」，从「功能堆砌」到「解决痛点」，从「等用户来」到「主动触达」。" },
+      { "type": "heading", "text": "定价的艺术" },
+      { "type": "paragraph", "text": "独立开发者最容易犯的错误是定价过低。自由定价研究显示，付费意愿与你的自信心呈正相关。提供免费层获取用户信任，但付费层的价值要足够清晰。建议使用「三档定价」策略，中间档位是真正的目标价格。" },
+      { "type": "heading", "text": "获客渠道的真实数据" },
+      { "type": "paragraph", "text": "我的 3000 用户来源分析：Twitter/X 内容营销占 35%、ProductHunt 发布占 20%、SEO 长尾流量占 18%、Reddit 和 HackerNews 占 12%、其他渠道占 15%。关键是找到一个最适合你产品的核心渠道，然后持续深耕。" },
+      { "type": "heading", "text": "第一年的收入与教训" },
+      { "type": "paragraph", "text": "坦诚地说，第一年的收入只够覆盖服务器费用和咖啡。但这 3000 个用户教会了我关于产品、市场和用户需求的一切。现在我的产品月收入已经超过了之前的全职薪资。独立开发不是短跑，而是一场马拉松。" }
+    ]
+  }
+]
